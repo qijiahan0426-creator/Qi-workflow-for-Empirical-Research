@@ -1,0 +1,12 @@
+stata:
+  cli_path: "/Applications/Stata/StataMP.app/Contents/MacOS/StataMP"
+  mode: "batch"
+  default_args:
+    - "-b"
+paths:
+  projects_root: "projects"
+runner:
+  default_project: "demo_paper"
+  store_manifest: true
+  fail_on_rc: true
+  capture_tail_lines: 120
